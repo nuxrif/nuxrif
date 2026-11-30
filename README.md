@@ -14,7 +14,7 @@
   <h2 style="font-family: 'Oswald', sans-serif;">01. EXECUTIVE SUMMARY</h2>
 </div>
 
-I am **Sharif Ahammed**, an innovative Senior Web Developer and AI Automation Creator with over **18 years of professional experience** in the technology industry. I specialize in transforming complex, abstract concepts into robust, high-performance, and scalable software solutions. My engineering philosophy centers on combining clean architecture with cutting-edge technology to drive digital transformation.
+I am **Sharif Ahammed**, an innovative Senior Web Developer and AI Automation Creator with over **17 years of professional experience** in the technology industry. I specialize in transforming complex, abstract concepts into robust, high-performance, and scalable software solutions. My engineering philosophy centers on combining clean architecture with cutting-edge technology to drive digital transformation.
 
 Currently, I serve as a **Senior Web Developer at 51Blocks** (USA), where I focus on empowering small businesses through high-performance web solutions and innovative digital strategies. With over 12 years of expertise in WordPress and Linux Server Administration, I ensure optimal security, stability, and speed for every deployment.
 
