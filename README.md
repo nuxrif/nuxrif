@@ -65,7 +65,7 @@ Currently, I serve as a **Senior Web Developer at 51Blocks** (USA), where I focu
 <p align="center">
   <a href="https://sharif.bd">🌐 sharif.bd</a> • 
   <a href="https://www.linkedin.com/in/nuxrif">🔗 LinkedIn</a> • 
-  <a href="mailto:sa.mollick@gmail.com">📧 sa.mollick@gmail.com</a> • 
+  <a href="mailto:sharif.html@gmail.com">📧 sharif.html@gmail.com</a> • 
   📍 Lalbagh, Dhaka
 </p>
 
